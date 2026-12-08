@@ -1,6 +1,7 @@
 :root {
     --primaryColor: rgba(44, 153, 132, 1);
     --secondaryColor: #099078;
+    --cardBorder: 10px;
 }
 
 * {
@@ -10,6 +11,7 @@
 
 body {
     margin: 0;
+    background-color: rgb(230, 231, 232);
 }
 
 #wrapper {
@@ -54,18 +56,49 @@ img {
     background-color: var(--primaryColor);
 }
 
+.month {
+    display: grid;
+    width: 100%;
+    grid-template-columns: auto 1fr;
+    margin: 8px;
+    gap: 10px
+}
+
+.calDev {
+    background-color: gray;
+    height: 8px;
+    width: 90%;
+    align-self: center;
+}
+
 .container {
     display: flex;
     flex-wrap: wrap;
 }
 
 .card {
-    background-color: green;
-    height: 200px;
-    width: 100px;
+    background-color: #2A443F; /*#FFD6D1;*/
+    height: auto;
+    width: 150px;
     margin: 10px;
+    border-radius: var(--cardBorder);
+}
+
+.card img {
+    height: 50%;
+    overflow: hidden;
+    border-radius: var(--cardBorder) var(--cardBorder) 0px 0px;
+}
+
+.card h3 {
+    color: rgb(204, 206, 207);
 }
 
 .card p {
     padding: 5px;
+    color: rgb(204, 206, 207);
+}
+
+.kont article {
+    margin: 0px 0px 10px 0px;
 }
