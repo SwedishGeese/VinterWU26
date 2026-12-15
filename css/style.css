@@ -1,12 +1,21 @@
 :root {
-    --primaryColor: rgba(44, 153, 132, 1);
+    --primaryColor: #2c9984;
     --secondaryColor: #099078;
+    --tertiaryColor: #2A443F;
+    --quaternaryColor: #f1f1f1;
+    /*--quaternaryColor: #cccecf;*/     /*orginal quarternary*/
     --cardBorder: 10px;
+}
+
+::-webkit-scrollbar {
+    display: none;
 }
 
 * {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 body {
@@ -26,19 +35,45 @@ header {
 }
 
 nav {
+    display: flex;
     height: 5%;
     background-color: var(--secondaryColor);
+}
+
+a {
+    color: black;
+    text-decoration: none;
+    padding: 0px 2px 0px 2px;
+    margin: 5px;
+    border-radius: 2px;
+}
+
+a:hover {
+    color: var(--quaternaryColor);
+    background-color: var(--tertiaryColor);
+    scale: 102%;
+    transition: ease 0.15s; 
+}
+
+a.current {
+    color: var(--quaternaryColor);
+    background-color: var(--tertiaryColor);
 }
 
 main {
     height: 95%;
     display: grid;
-    grid-template-rows: 60% 40%;
+    grid-template-rows: 70% 30%;
 }
 
 #mainImg {
+    display: grid;
     height: 100%;
     background-color: orange;
+    background-image: url(../img/mainBild.jpg);
+    background-size: cover;
+    background-position: 0px -100px;
+    filter: brightness(90%);
 }
 
 img {
@@ -48,17 +83,29 @@ img {
 }
 
 #title {
-    background-color: var(--secondaryColor);
+    width: 205px;
+    align-self: last baseline;
+    text-align: left;
+    padding: 5px 10px 5px 10px;
+    margin: 5px;
+    border-radius: 5px;
+    border: var(--tertiaryColor) solid 2px;
+    background-color: var(--primaryColor);
 }
 
 #mainArticle {
     height: 100%;
-    background-color: var(--primaryColor);
+    width: 100%;
+    background-color: #d8d8d8;
+    border: var(--tertiaryColor) solid;
+    border-width: 5px 0px 0px 0px;
+    font-size: 1.2rem;
+    padding: 5px 10px 10px 10px;
+    overflow-y: scroll;
 }
 
 .month {
     display: grid;
-    width: 100%;
     grid-template-columns: auto 1fr;
     margin: 8px;
     gap: 10px
@@ -77,11 +124,16 @@ img {
 }
 
 .card {
-    background-color: #2A443F; /*#FFD6D1;*/
+    background-color: var(--tertiaryColor); /*#FFD6D1;*/
     height: auto;
     width: 150px;
     margin: 10px;
     border-radius: var(--cardBorder);
+}
+
+.card:hover {
+    scale: 105%;
+    transition: ease 0.2s; 
 }
 
 .card img {
@@ -91,12 +143,13 @@ img {
 }
 
 .card h3 {
-    color: rgb(204, 206, 207);
+    padding: 2px;
+    color: var(--quaternaryColor);
 }
 
 .card p {
     padding: 5px;
-    color: rgb(204, 206, 207);
+    color: var(--quaternaryColor);
 }
 
 .kont article {
