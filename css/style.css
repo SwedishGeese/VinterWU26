@@ -7,9 +7,7 @@
     --cardBorder: 10px;
 }
 
-::-webkit-scrollbar {
-    display: none;
-}
+
 
 * {
     margin: 0;
@@ -25,7 +23,7 @@ body {
 
 #wrapper {
     height: 100vh;
-    width: 100vw;
+    width: 100%;
 }
 
 header {
@@ -98,10 +96,26 @@ img {
     width: 100%;
     background-color: #d8d8d8;
     border: var(--tertiaryColor) solid;
-    border-width: 5px 0px 0px 0px;
+    border-width: 5px 0px 0px 5px;
+    border-radius: 15px 0px 0px 0px;
     font-size: 1.2rem;
-    padding: 5px 10px 10px 10px;
     overflow-y: scroll;
+}
+
+#mainArticle::-webkit-scrollbar {
+    display: none;
+}
+
+.color2 {
+    border: 5px var(--secondaryColor) solid;
+    border-width: 5px 0px 0px 5px;
+    
+}
+
+.color1 {
+    border: var(--primaryColor) solid;
+    border-width: 5px 0px 0px 5px;
+    padding: 5px 10px 10px 10px;
 }
 
 .month {
